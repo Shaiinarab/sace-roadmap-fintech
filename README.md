@@ -155,7 +155,7 @@ Workflow نمی‌تواند Pages را در مخزن جدید به‌صورت �
 
 
 
-**قابلیت‌های همکاری احتمالی (نه مسیر مستقل SACE):** [مدیریت](https://github.com/Shaiinarab/zand-sace/blob/main/06-research/interdisciplinary-management.md) · [حقوق](https://github.com/Shaiinarab/zand-sace/blob/main/06-research/interdisciplinary-law.md) · [حسابداری](https://github.com/Shaiinarab/zand-sace/blob/main/06-research/interdisciplinary-accounting.md).
+**قابلیت‌های همکاری احتمالی (نه مسیر مستقل SACE):** [یادداشت قابلیت‌های همکاران](https://github.com/Shaiinarab/zand-sace/blob/main/06-research/archive/partner-capability-notes.md).
 
 ## همکاری میان‌رشته‌ای: مدیریت، حقوق و حسابداری
 
@@ -188,4 +188,4 @@ Workflow نمی‌تواند Pages را در مخزن جدید به‌صورت �
 - حقوق: نقشه قرارداد، داده، رضایت و حقوق مصرف‌کننده
 - حسابداری: ثبت رویداد، تطبیق و گزارش مالی ساختگی
 
-هیچ پول واقعی، حساب بانکی، داده مشتری یا اتصال پرداخت واقعی در پایلوت آموزشی استفاده نشود. هر انجمن می‌تواند ماژول مستقل خودش را در مخزن خود اداره کند.
+هیچ پول واقعی، حساب بانکی، داده مشتری یا اتصال پرداخت واقعی در پایلوت آموزشی استفاده نشود. هر انجمن می‌تواند در صورت تمایل، پس از توافق، در همین پروژه و در حوزه تخصصی مرتبط مشارکت کند؛ مسیر مستقلی از پیش ساخته نمی‌شود.
