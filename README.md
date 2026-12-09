@@ -6,9 +6,9 @@
 
 **وب‌سایت:** https://shaiinarab.github.io/Fintech-roadmap/
 
-## جایگاه در جامعه مالی زند
+## جایگاه در اکوسیستم مالی SACE
 
-این مسیر شاخه محصول و کارآفرینی در **Zand Financial Systems Lab** است:
+این مسیر شاخه محصول و کارآفرینی در **SACE Financial Systems & Product Lab** است:
 
 - **FinTech** — کشف مسئله، محصول مالی، زیرساخت و ساخت استارتاپ
 - [Quantitative Finance Roadmap](https://github.com/Shaiinarab/Quant-roadmap) — داده، مدل‌سازی، تحلیل و ریسک کمی
@@ -141,14 +141,48 @@ Workflow نمی‌تواند Pages را در مخزن جدید به‌صورت �
 
 ## اتصال به اکوسیستم Zand CE
 
-این مسیر مستقل است، اما از هسته مشترک مهارت‌ها و معیارهای تحویل در [Zand CE Hub](https://shaiinarab.github.io/zand-ce-association/) و [معماری یادگیری میان‌رشته‌ای](https://github.com/Shaiinarab/zand-ce-association/blob/main/06-research/learning-architecture.md) پیروی می‌کند.
+این مسیر مستقل است، اما از هسته مشترک مهارت‌ها و معیارهای تحویل در [SACE](https://shaiinarab.github.io/zand-ce-association/) و [معماری یادگیری میان‌رشته‌ای](https://github.com/Shaiinarab/zand-ce-association/blob/main/06-research/learning-architecture.md) پیروی می‌کند.
 
 - [Workshop Zero — AI & Agent Engineering](https://shaiinarab.github.io/workshop-zero/)
 - [Bootcraft — Systems & Linux](https://shaiinarab.github.io/bootcraft-workshops/)
-- [Zand Researcher — Research Skills](https://shaiinarab.github.io/zand-researcher/)
+- [Researcher — Research Skills](https://shaiinarab.github.io/zand-researcher/)
 - [CE English — Technical English](https://shaiinarab.github.io/ce-english/)
 - [Web3 & DeFi Roadmap](https://shaiinarab.github.io/web3-roadmap/)
 - [Quantitative Finance Roadmap](https://shaiinarab.github.io/Quant-roadmap/)
 - [FinTech Roadmap](https://shaiinarab.github.io/Fintech-roadmap/)
 
 تیم‌های پروژه بر اساس مسئله شکل می‌گیرند؛ دانشجوها می‌توانند از چند مسیر عضو بگیرند و با Project Brief، interfaceهای روشن و بازبینی همتا همکاری کنند.
+
+
+## همکاری میان‌رشته‌ای: مدیریت، حقوق و حسابداری
+
+محصول فین‌تک فقط مسئله مهندسی نیست. تیم محصول باید مسئله مشتری، عملیات مالی، حقوق، کنترل و نگهداری را هم‌زمان بررسی کند. همکاری با انجمن‌های علمی مدیریت، حقوق و حسابداری در این مخزن **پیشنهاد** است؛ تا توافق مسئولان، مشارکت رسمی تلقی نمی‌شود.
+
+### مسیرهای تخصصی مکمل
+
+**مدیریت — راهبرد و محصول**
+- کشف مسئله، بخش‌بندی مشتری و Jobs-to-be-Done
+- راهبرد محصول، اولویت‌بندی، عملیات، همکاری با بانک/پرداخت‌یار و مدیریت ریسک عملیاتی
+- مدل درآمد، unit economics، قیمت‌گذاری، هزینه جذب و نگهداشت
+- Go-to-market و معیارهای پذیرش؛ بدون وعده رشد یا سود
+
+**حقوق — حاکمیت و حقوق کاربر**
+- قرارداد کاربر، قرارداد پذیرنده و نقش طرف‌های خدمت
+- تجارت الکترونیکی، پرداخت، حریم خصوصی، مالکیت داده و مالکیت فکری
+- حقوق مصرف‌کننده، افشای کارمزد و رسیدگی به شکایت
+- مرور الزامات مجوز و مقررات با منبع رسمی و وکیل/استاد متخصص؛ این نقشه راه مشاوره حقوقی نیست
+
+**حسابداری — ثبت و کنترل مالی**
+- مبانی دوطرفه، chart of accounts، ledger و ثبت رویدادهای مالی
+- reconciliation، settlement، کنترل داخلی و audit trail
+- گزارش‌های مالی، جریان نقد، بهای تمام‌شده و مالیات
+- پیوند درآمد، هزینه ریسک و هزینه عملیاتی با unit economics
+
+### پروژه مشترک پیشنهادی
+یک سامانه نمایشی مدیریت دریافتی کسب‌وکار کوچک با داده ساختگی:
+- کامپیوتر: mock API، دفترکل آزمایشی، امنیت و رابط
+- مدیریت: کشف مسئله، عملیات و معیار محصول
+- حقوق: نقشه قرارداد، داده، رضایت و حقوق مصرف‌کننده
+- حسابداری: ثبت رویداد، تطبیق و گزارش مالی ساختگی
+
+هیچ پول واقعی، حساب بانکی، داده مشتری یا اتصال پرداخت واقعی در پایلوت آموزشی استفاده نشود. هر انجمن می‌تواند ماژول مستقل خودش را در مخزن خود اداره کند.
