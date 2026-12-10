@@ -4,15 +4,15 @@
 
 **تمرکز این مسیر: ساختن کسب‌وکار مفید، نه صرفاً ساختن یک اپلیکیشن مالی.** فناوری زمانی ارزش دارد که مسئله واقعی مشتری را با مدل عملیاتی، اقتصادی و حقوقی قابل دفاع حل کند.
 
-**وب‌سایت:** https://shaiinarab.github.io/zand-ce-roadmap-fintech/
+**وب‌سایت:** https://shaiinarab.github.io/sace-roadmap-fintech/
 
 ## جایگاه در اکوسیستم مالی SACE
 
 این مسیر شاخه محصول و کارآفرینی در **SACE Financial Systems & Product Lab** است:
 
 - **FinTech** — کشف مسئله، محصول مالی، زیرساخت و ساخت استارتاپ
-- [Quantitative Finance Roadmap](https://github.com/Shaiinarab/zand-ce-roadmap-quant) — داده، مدل‌سازی، تحلیل و ریسک کمی
-- [Web3 & DeFi Roadmap](https://github.com/Shaiinarab/zand-ce-roadmap-web3) — زیرساخت بلاکچین و پروتکل‌های غیرمتمرکز
+- [Quantitative Finance Roadmap](https://github.com/Shaiinarab/sace-roadmap-quant) — داده، مدل‌سازی، تحلیل و ریسک کمی
+- [Web3 & DeFi Roadmap](https://github.com/Shaiinarab/sace-roadmap-web3) — زیرساخت بلاکچین و پروتکل‌های غیرمتمرکز
 
 ## خروجی مورد انتظار
 
@@ -141,21 +141,21 @@ Workflow نمی‌تواند Pages را در مخزن جدید به‌صورت �
 
 ## اتصال به اکوسیستم SACE
 
-این مسیر مستقل است، اما از هسته مشترک مهارت‌ها و معیارهای تحویل در [SACE](https://shaiinarab.github.io/zand-ce-hub/) و [معماری یادگیری میان‌رشته‌ای](https://github.com/Shaiinarab/zand-ce-hub/blob/main/06-research/learning-architecture.md) پیروی می‌کند.
+این مسیر مستقل است، اما از هسته مشترک مهارت‌ها و معیارهای تحویل در [SACE](https://shaiinarab.github.io/sace-hub/) و [معماری یادگیری میان‌رشته‌ای](https://github.com/Shaiinarab/sace-hub/blob/main/06-research/learning-architecture.md) پیروی می‌کند.
 
-- [Workshop Zero — AI & Agent Engineering](https://shaiinarab.github.io/zand-ce-event-workshop-zero/)
-- [Bootcraft — Systems & Linux](https://shaiinarab.github.io/zand-ce-event-bootcraft/)
-- [Researcher — Research Skills](https://shaiinarab.github.io/zand-ce-roadmap-research/)
-- [CE English — Technical English](https://shaiinarab.github.io/zand-ce-course-technical-english/)
-- [Web3 & DeFi Roadmap](https://shaiinarab.github.io/zand-ce-roadmap-web3/)
-- [Quantitative Finance Roadmap](https://shaiinarab.github.io/zand-ce-roadmap-quant/)
-- [FinTech Roadmap](https://shaiinarab.github.io/zand-ce-roadmap-fintech/)
+- [Workshop Zero — AI & Agent Engineering](https://shaiinarab.github.io/sace-roadmap-everyday-ai/)
+- [Bootcraft — Systems & Linux](https://shaiinarab.github.io/sace-event-bootcraft/)
+- [Researcher — Research Skills](https://shaiinarab.github.io/sace-roadmap-research/)
+- [CE English — Technical English](https://shaiinarab.github.io/sace-course-technical-english/)
+- [Web3 & DeFi Roadmap](https://shaiinarab.github.io/sace-roadmap-web3/)
+- [Quantitative Finance Roadmap](https://shaiinarab.github.io/sace-roadmap-quant/)
+- [FinTech Roadmap](https://shaiinarab.github.io/sace-roadmap-fintech/)
 
 تیم‌های پروژه بر اساس مسئله شکل می‌گیرند؛ دانشجوها می‌توانند از چند مسیر عضو بگیرند و با Project Brief، interfaceهای روشن و بازبینی همتا همکاری کنند.
 
 
 
-**قابلیت‌های همکاری احتمالی (نه مسیر مستقل SACE):** [یادداشت قابلیت‌های همکاران](https://github.com/Shaiinarab/zand-ce-hub/blob/main/06-research/archive/partner-capability-notes.md).
+**قابلیت‌های همکاری احتمالی (نه مسیر مستقل SACE):** [یادداشت قابلیت‌های همکاران](https://github.com/Shaiinarab/sace-hub/blob/main/06-research/archive/partner-capability-notes.md).
 
 ## همکاری میان‌رشته‌ای: مدیریت، حقوق و حسابداری
 
